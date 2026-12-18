@@ -183,6 +183,12 @@ def main(argv=None) -> int:
         else:
             nok = False
 
+    if pc.colt_mode.isChecked():
+        # This profile has its own definitions. MainWidget requires ecu.zip.
+        from ddt4all.plugins.mitsubishi_colt import plugin_entry
+        plugin_entry()
+        return 0
+
     w = MainWidget(app, vehicles)
     options.main_window = w
     w.show()

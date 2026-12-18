@@ -240,6 +240,9 @@ class MainWindowOptions(J2534TileMixin, widgets.QDialog):
         can2checklayout.addStretch()
         layout.addLayout(can2checklayout)
 
+        self.colt_mode = widgets.QCheckBox(_("Open Mitsubishi Colt Z30 (MUT-III) directly"))
+        layout.addWidget(self.colt_mode)
+
         darkstylelayout = widgets.QHBoxLayout()
         self.darklayoutcheck = widgets.QCheckBox()
         self.darklayoutcheck.setChecked(options.dark_mode)

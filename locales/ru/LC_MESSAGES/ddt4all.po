@@ -2599,3 +2599,576 @@ msgstr "Ошибка длины кадра: "
 
 msgid "Frame hex error: "
 msgstr "Ошибка hex кадра: "
+
+msgid "A-M/T EEPROM consistency"
+msgstr "Целостность EEPROM коробки"
+
+msgid "A-M/T fault reported"
+msgstr "Получен сигнал неисправности A-M/T"
+
+msgid "A-M/T monitoring data"
+msgstr "Данные контроля A-M/T"
+
+msgid "A-M/T plausibility"
+msgstr "Достоверность данных A-M/T"
+
+msgid "A-M/T relay off"
+msgstr "Реле A-M/T выключено"
+
+msgid "A-M/T relay on"
+msgstr "Реле A-M/T включено"
+
+msgid "A-M/T timeout"
+msgstr "Нет сообщений A-M/T"
+
+msgid "A/C timeout"
+msgstr "Нет сообщений кондиционера"
+
+msgid "A/D conversion"
+msgstr "АЦП"
+
+msgid "ABS / ASC fault reported"
+msgstr "Получен сигнал неисправности ABS или ASC"
+
+msgid "ABS / ASC timeout"
+msgstr "Нет сообщений ABS или ASC"
+
+msgid "ASC plausibility"
+msgstr "Достоверность данных ASC"
+
+msgid "Acceleration / yaw timeout"
+msgstr "Нет сообщений датчика ускорения и рыскания"
+
+msgid "Active"
+msgstr "Активна"
+
+msgid "Adaptation plausibility"
+msgstr "Достоверность адаптации"
+
+msgid "Adaptation sensor conditions"
+msgstr "Условия адаптации по датчикам"
+
+msgid "Adaptation timeout"
+msgstr "Тайм-аут адаптации"
+
+msgid "Alternator FR signal"
+msgstr "Сигнал FR генератора"
+
+msgid "Ambiguous ECU reply"
+msgstr "Неоднозначный ответ ЭБУ"
+
+msgid "Backup supply"
+msgstr "Резервное питание"
+
+msgid "A-M/T signal (Break)"
+msgstr "Сигнал A-M/T (Break)"
+
+msgid "CAN bus-off"
+msgstr "Отключение узла CAN"
+
+msgid "Calculated load"
+msgstr "Расчётная нагрузка"
+
+msgid "Camshaft sensor"
+msgstr "Датчик распредвала"
+
+msgid "Catalyst efficiency"
+msgstr "Эффективность катализатора"
+
+msgid "CeDrive signal"
+msgstr "Сигнал CeDrive"
+
+msgid "Cluster timeout"
+msgstr "Нет сообщений щитка приборов"
+
+msgid "Clutch actuator"
+msgstr "Актуатор сцепления"
+
+msgid "Clutch control RAM"
+msgstr "ОЗУ управления сцеплением"
+
+msgid "Clutch drive bridge"
+msgstr "Мост управления сцеплением"
+
+msgid "Clutch position"
+msgstr "Положение сцепления"
+
+msgid "Clutch protection"
+msgstr "Защита сцепления"
+
+msgid "Clutch release"
+msgstr "Выключение сцепления"
+
+msgid "Clutch reserve"
+msgstr "Резерв сцепления"
+
+msgid "Clutch torque capacity"
+msgstr "Передача момента сцеплением"
+
+msgid "Clutch wear limit"
+msgstr "Предельный износ сцепления"
+
+msgid "Conditions not met"
+msgstr "Условия не выполнены"
+
+msgid "Connect an ELM327 and disable CAN2."
+msgstr "Подключите ELM327 и отключите CAN2."
+
+msgid "Coolant sensor"
+msgstr "Датчик температуры охлаждающей жидкости"
+
+msgid "Coolant temperature"
+msgstr "Температура охлаждающей жидкости"
+
+msgid "Crankshaft sensor"
+msgstr "Датчик коленвала"
+
+msgid "Current VIN"
+msgstr "Текущий VIN"
+
+msgid "DEMO · Synthetic data only. No adapter access."
+msgstr "ДЕМО · Только синтетические данные. Адаптер не используется."
+
+msgid "DTC count and length disagree"
+msgstr "Количество ошибок не соответствует длине ответа"
+
+msgid "DTC mismatch"
+msgstr "Код в ответе не совпадает с запросом"
+
+msgid "Diagnostic information"
+msgstr "Диагностическая информация"
+
+msgid "Disengagement blocked by clutch"
+msgstr "Сцепление препятствует выключению передачи"
+
+msgid "Display timeout"
+msgstr "Нет сообщений дисплея"
+
+msgid "Downshift inhibited"
+msgstr "Запрет понижения передачи"
+
+msgid "Downstream oxygen heater"
+msgstr "Подогрев заднего датчика кислорода"
+
+msgid "Downstream oxygen sensor"
+msgstr "Задний датчик кислорода"
+
+msgid "Drum 1 adaptation"
+msgstr "Адаптация барабана 1"
+
+msgid "Drum 1 end stops"
+msgstr "Концевые положения барабана 1"
+
+msgid "Drum 2 adaptation"
+msgstr "Адаптация барабана 2"
+
+msgid "Drum 2 end stops"
+msgstr "Концевые положения барабана 2"
+
+msgid "Drum connectors reversed"
+msgstr "Перепутаны разъёмы барабанов"
+
+msgid "ECU EEPROM"
+msgstr "EEPROM блока управления"
+
+msgid "ECU busy"
+msgstr "ЭБУ занят"
+
+msgid "ECU communication"
+msgstr "Связь ЭБУ"
+
+msgid "ECU identification and VIN"
+msgstr "Идентификация ЭБУ и VIN"
+
+msgid "ECU processor"
+msgstr "Процессор ЭБУ"
+
+msgid "ECU shutdown during shift"
+msgstr "Отключение ЭБУ при переключении"
+
+msgid "ELM trace · May contain VIN"
+msgstr "Журнал ELM · Может содержать VIN"
+
+msgid "EPS timeout"
+msgstr "Нет сообщений усилителя руля"
+
+msgid "ETACS timeout"
+msgstr "Нет сообщений ETACS"
+
+msgid "Empty ELM reply"
+msgstr "Пустой ответ ELM"
+
+msgid "Encoder / potentiometer 1"
+msgstr "Энкодер и потенциометр 1"
+
+msgid "Encoder / potentiometer 2"
+msgstr "Энкодер и потенциометр 2"
+
+msgid "Engagement blocked by clutch"
+msgstr "Сцепление препятствует включению передачи"
+
+msgid "Engine RAM"
+msgstr "ОЗУ двигателя"
+
+msgid "Engine fault reported"
+msgstr "Получен сигнал неисправности двигателя"
+
+msgid "Engine sensors · OBD-II 01"
+msgstr "Датчики двигателя · OBD-II 01"
+
+msgid "Engine speed"
+msgstr "Обороты двигателя"
+
+msgid "Engine timeout"
+msgstr "Нет сообщений двигателя"
+
+msgid "Experimental · Read only. Verify physical addresses for this ECU. Code descriptions refer to petrol MPI and Allshift."
+msgstr "Экспериментальный режим · Только чтение. Сверьте адреса ЭБУ. Описания кодов относятся к бензиновым MPI и Allshift."
+
+msgid "Fail-safe control"
+msgstr "Управление аварийным режимом"
+
+msgid "Fail-safe supervision"
+msgstr "Контроль аварийного режима"
+
+msgid "Fault details · 17"
+msgstr "Подробности ошибки · 17"
+
+msgid "Faults and status · HEX"
+msgstr "Ошибки и статус · HEX"
+
+msgid "Faults and status · SAE"
+msgstr "Ошибки и статус · SAE"
+
+msgid "Fuel regulation"
+msgstr "Регулирование подачи топлива"
+
+msgid "Full RAM check"
+msgstr "Полная проверка ОЗУ"
+
+msgid "Gear control RAM"
+msgstr "ОЗУ управления коробкой"
+
+msgid "Gear disengagement"
+msgstr "Выключение передачи"
+
+msgid "Gear drive bridge"
+msgstr "Мост управления передачами"
+
+msgid "Gear engagement"
+msgstr "Включение передачи"
+
+msgid "Gear slip-out"
+msgstr "Самопроизвольное выключение передачи"
+
+msgid "Gearbox calculation input"
+msgstr "Входной сигнал расчёта параметров коробки"
+
+msgid "Gearbox encoder 1"
+msgstr "Энкодер коробки 1"
+
+msgid "Gearbox encoder 2"
+msgstr "Энкодер коробки 2"
+
+msgid "Gearbox potentiometer 1"
+msgstr "Потенциометр коробки 1"
+
+msgid "Gearbox potentiometer 2"
+msgstr "Потенциометр коробки 2"
+
+msgid "Gearbox speed plausibility"
+msgstr "Достоверность оборотов коробки"
+
+msgid "Gearbox speed signal high"
+msgstr "Высокий сигнал оборотов коробки"
+
+msgid "Hardware version"
+msgstr "Версия оборудования"
+
+msgid "Ignition angle plausibility"
+msgstr "Достоверность угла зажигания"
+
+msgid "Immobilizer"
+msgstr "Иммобилайзер"
+
+msgid "Incomplete ISO-TP reply"
+msgstr "Неполный ответ ISO-TP"
+
+msgid "Injector 1"
+msgstr "Форсунка 1"
+
+msgid "Injector 2"
+msgstr "Форсунка 2"
+
+msgid "Injector 3"
+msgstr "Форсунка 3"
+
+msgid "Injector 4"
+msgstr "Форсунка 4"
+
+msgid "Intake air temperature"
+msgstr "Температура воздуха на впуске"
+
+msgid "Intake temperature sensor"
+msgstr "Датчик температуры воздуха на впуске"
+
+msgid "Invalid CAN frame or RX ID"
+msgstr "Некорректный кадр CAN или адрес RX"
+
+msgid "Invalid ISO-TP frame"
+msgstr "Некорректный кадр ISO-TP"
+
+msgid "Invalid ISO-TP length"
+msgstr "Некорректная длина ISO-TP"
+
+msgid "Invalid ISO-TP sequence or length"
+msgstr "Нарушена последовательность или длина ISO-TP"
+
+msgid "Invalid K-Line configuration"
+msgstr "Неверные настройки K-Line"
+
+msgid "Invalid K-Line frame"
+msgstr "Неверный кадр K-Line"
+
+msgid "Invalid measurement length"
+msgstr "Недопустимая длина показания"
+
+msgid "Item"
+msgstr "Параметр"
+
+msgid "K-Line address mismatch"
+msgstr "Не совпадает адрес K-Line"
+
+msgid "K-Line length or checksum error"
+msgstr "Ошибка длины или контрольной суммы K-Line"
+
+msgid "Knock sensor"
+msgstr "Датчик детонации"
+
+msgid "Local record · 21 (raw)"
+msgstr "Данные по локальному коду · 21 (байты)"
+
+msgid "Low voltage during adaptation"
+msgstr "Низкое напряжение при адаптации"
+
+msgid "MIVEC oil valve circuit"
+msgstr "Цепь масляного клапана MIVEC"
+
+msgid "MIVEC timing"
+msgstr "Фазы газораспределения MIVEC"
+
+msgid "MUT diagnostic variant"
+msgstr "Диагностический вариант MUT"
+
+msgid "Main throttle signal high"
+msgstr "Высокий сигнал основного датчика дросселя"
+
+msgid "Main throttle signal low"
+msgstr "Низкий сигнал основного датчика дросселя"
+
+msgid "Manifold pressure"
+msgstr "Давление во впускном коллекторе"
+
+msgid "Manifold pressure sensor"
+msgstr "Датчик давления во впуске"
+
+msgid "Misfire 1"
+msgstr "Пропуски зажигания в цилиндре 1"
+
+msgid "Misfire 2"
+msgstr "Пропуски зажигания в цилиндре 2"
+
+msgid "Misfire 3"
+msgstr "Пропуски зажигания в цилиндре 3"
+
+msgid "Misfire 4"
+msgstr "Пропуски зажигания в цилиндре 4"
+
+msgid "Missing DTC count"
+msgstr "Нет счётчика ошибок"
+
+msgid "Missing data or identifier mismatch"
+msgstr "Нет данных или не совпадает идентификатор"
+
+msgid "Mixture feedback"
+msgstr "Обратная связь регулирования смеси"
+
+msgid "Multiple misfires"
+msgstr "Множественные пропуски зажигания"
+
+msgid "Negative response"
+msgstr "Отрицательный ответ"
+
+msgid "No codes returned"
+msgstr "ЭБУ не вернул кодов"
+
+msgid "Non-driven axle speed"
+msgstr "Скорость неприводной оси"
+
+msgid "Not detected"
+msgstr "Не обнаружена"
+
+msgid "Open Mitsubishi Colt Z30 (MUT-III) directly"
+msgstr "Открыть Mitsubishi Colt Z30 (MUT-III) напрямую"
+
+msgid "Origin / supplier"
+msgstr "Источник и поставщик"
+
+msgid "Original VIN"
+msgstr "Исходный VIN"
+
+msgid "Part number"
+msgstr "Номер детали"
+
+msgid "Pedal plausibility"
+msgstr "Достоверность положения педали"
+
+msgid "Pedal sensor correlation"
+msgstr "Согласованность датчиков педали газа"
+
+msgid "Pedal signal high"
+msgstr "Высокий сигнал педали газа"
+
+msgid "Pedal signal low"
+msgstr "Низкий сигнал педали газа"
+
+msgid "Pending"
+msgstr "Ожидает подтверждения"
+
+msgid "Pressure plausibility"
+msgstr "Достоверность давления во впуске"
+
+msgid "Purge solenoid"
+msgstr "Клапан продувки адсорбера"
+
+msgid "Query / response"
+msgstr "Обмен запросами и ответами"
+
+msgid "RPM plausibility"
+msgstr "Достоверность оборотов двигателя"
+
+msgid "Read"
+msgstr "Прочитать"
+
+msgid "Repeat every second"
+msgstr "Повторять через секунду"
+
+msgid "Request out of range"
+msgstr "Запрос вне допустимого диапазона"
+
+msgid "Response pending without final reply"
+msgstr "ЭБУ запросил ожидание, итоговый ответ не получен"
+
+msgid "SRS fault reported"
+msgstr "Получен сигнал неисправности SRS"
+
+msgid "SRS timeout"
+msgstr "Нет сообщений SRS"
+
+msgid "Save trace"
+msgstr "Сохранить журнал"
+
+msgid "Save trace (may include VIN)"
+msgstr "Сохранение журнала (может содержать VIN)"
+
+msgid "Secondary throttle signal high"
+msgstr "Высокий сигнал второго датчика дросселя"
+
+msgid "Secondary throttle signal low"
+msgstr "Низкий сигнал второго датчика дросселя"
+
+msgid "Service not supported"
+msgstr "Сервис не поддерживается"
+
+msgid "Shift drum 1 motion"
+msgstr "Движение барабана выбора передач 1"
+
+msgid "Shift drum 2 motion"
+msgstr "Движение барабана выбора передач 2"
+
+msgid "Shift drum drive"
+msgstr "Привод барабана выбора передач"
+
+msgid "Shift program selector"
+msgstr "Селектор программы переключения"
+
+msgid "Software version"
+msgstr "Версия ПО"
+
+msgid "Speed signal"
+msgstr "Сигнал скорости"
+
+msgid "Steering angle timeout"
+msgstr "Нет сообщений датчика угла руля"
+
+msgid "Stored"
+msgstr "Сохранена"
+
+msgid "Stored gearbox adaptations"
+msgstr "Сохранённые адаптации коробки"
+
+msgid "Subfunction not supported"
+msgstr "Подфункция не поддерживается"
+
+msgid "Supplier data"
+msgstr "Дополнительные данные производителя"
+
+msgid "Target speed too high"
+msgstr "Завышенная целевая скорость"
+
+msgid "Test incomplete"
+msgstr "Тест не завершён"
+
+msgid "Throttle motor open circuit"
+msgstr "Обрыв цепи привода дросселя"
+
+msgid "Throttle position"
+msgstr "Положение дросселя"
+
+msgid "Throttle sensor plausibility"
+msgstr "Достоверность положения дросселя"
+
+msgid "Throttle servo range"
+msgstr "Диапазон привода дросселя"
+
+msgid "Throttle servo relay"
+msgstr "Реле привода дросселя"
+
+msgid "Torque limit"
+msgstr "Ограничение момента"
+
+msgid "Torque supervision"
+msgstr "Контроль момента"
+
+msgid "Unexpected identification format"
+msgstr "Неизвестный формат идентификации"
+
+msgid "Unexpected response service"
+msgstr "Неожиданный сервис в ответе"
+
+msgid "Unsupported read request"
+msgstr "Неподдерживаемый запрос чтения"
+
+msgid "Upstream oxygen heater"
+msgstr "Подогрев переднего датчика кислорода"
+
+msgid "Upstream oxygen sensor"
+msgstr "Передний датчик кислорода"
+
+msgid "Use a code such as P1710"
+msgstr "Введите код в формате P1710"
+
+msgid "Use two distinct physical CAN IDs"
+msgstr "Укажите два разных физических идентификатора CAN"
+
+msgid "Value / status"
+msgstr "Значение и статус"
+
+msgid "Variant coding"
+msgstr "Кодирование варианта"
+
+msgid "Vehicle speed"
+msgstr "Скорость автомобиля"
+
+msgid "Warning requested"
+msgstr "Запрошена индикация"

@@ -272,6 +272,9 @@ Vehicle-specific procedures are provided as Python modules under
 - `megane2_uch_reset.py`, `megane3_uch_reset.py` — Megane 2/3 UCH
 - `megane3_ab_reset.py` — Megane 3 air-bag reset
 - `megane3_eps_reset.py` — Megane 3 EPS
+- `mitsubishi_colt.py` — [Colt Z30 experimental read-only diagnostics](documentation/colt-z30.md)
+  over CAN and K-Line. Select **Open Mitsubishi Colt Z30 (MUT-III) directly**
+  at startup to run without a DDT2000 database, or choose **Plugins → Mitsubishi**.
 - `rsat4_reset.py` — RSAT4 system reset
 - `vin_crc.py` — VIN CRC calculation
 - `zoe_waterpump_counter_reset.py` — ZOE water-pump counting reset

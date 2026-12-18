@@ -458,7 +458,10 @@ class MainWidget(widgets.QMainWindow):
                     category_menus[category] = plugins_menu.addMenu(category)
 
                 plug_action = category_menus[category].addAction(name)
-                plug_action.triggered.connect(lambda state, a=plug.plugin_entry: self.launchPlugin(a))
+                if getattr(plug, "standalone", False):
+                    plug_action.triggered.connect(lambda state, a=plug.plugin_entry: self.launchStandalone(a))
+                else:
+                    plug_action.triggered.connect(lambda state, a=plug.plugin_entry: self.launchPlugin(a))
 
                 self.plugins[modulename] = plug
             except Exception as e:
@@ -731,6 +734,21 @@ class MainWidget(widgets.QMainWindow):
         core.QCoreApplication.processEvents()
         zipConvertXML(filename)
         self.logview.append(_("Zip job finished"))
+
+    def launchStandalone(self, entry):
+        # A modal dialog still processes timers belonging to the open ECU.
+        view = self.paramview
+        if not view:
+            return entry()
+        active = [timer for timer in (view.timer, view.tester_timer) if timer.isActive()]
+        for timer in active:
+            timer.stop()
+        try:
+            if entry():
+                view.initELM()
+        finally:
+            for timer in active:
+                timer.start()
 
     def launchPlugin(self, pim):
         if self.paramview:

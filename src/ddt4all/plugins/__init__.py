@@ -10,6 +10,7 @@ PLUGIN_MODULES = (
     "megane3_ab_reset",
     "megane3_eps_reset",
     "megane3_uch_reset",
+    "mitsubishi_colt",
     "rsat4_reset",
     "vin_crc",
     "zoe_waterpump_counter_reset",
