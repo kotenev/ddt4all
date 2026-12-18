@@ -2396,3 +2396,576 @@ msgstr ""
 
 msgid "Frame hex error: "
 msgstr ""
+
+msgid "A-M/T EEPROM consistency"
+msgstr ""
+
+msgid "A-M/T fault reported"
+msgstr ""
+
+msgid "A-M/T monitoring data"
+msgstr ""
+
+msgid "A-M/T plausibility"
+msgstr ""
+
+msgid "A-M/T relay off"
+msgstr ""
+
+msgid "A-M/T relay on"
+msgstr ""
+
+msgid "A-M/T timeout"
+msgstr ""
+
+msgid "A/C timeout"
+msgstr ""
+
+msgid "A/D conversion"
+msgstr ""
+
+msgid "ABS / ASC fault reported"
+msgstr ""
+
+msgid "ABS / ASC timeout"
+msgstr ""
+
+msgid "ASC plausibility"
+msgstr ""
+
+msgid "Acceleration / yaw timeout"
+msgstr ""
+
+msgid "Active"
+msgstr ""
+
+msgid "Adaptation plausibility"
+msgstr ""
+
+msgid "Adaptation sensor conditions"
+msgstr ""
+
+msgid "Adaptation timeout"
+msgstr ""
+
+msgid "Alternator FR signal"
+msgstr ""
+
+msgid "Ambiguous ECU reply"
+msgstr ""
+
+msgid "Backup supply"
+msgstr ""
+
+msgid "A-M/T signal (Break)"
+msgstr ""
+
+msgid "CAN bus-off"
+msgstr ""
+
+msgid "Calculated load"
+msgstr ""
+
+msgid "Camshaft sensor"
+msgstr ""
+
+msgid "Catalyst efficiency"
+msgstr ""
+
+msgid "CeDrive signal"
+msgstr ""
+
+msgid "Cluster timeout"
+msgstr ""
+
+msgid "Clutch actuator"
+msgstr ""
+
+msgid "Clutch control RAM"
+msgstr ""
+
+msgid "Clutch drive bridge"
+msgstr ""
+
+msgid "Clutch position"
+msgstr ""
+
+msgid "Clutch protection"
+msgstr ""
+
+msgid "Clutch release"
+msgstr ""
+
+msgid "Clutch reserve"
+msgstr ""
+
+msgid "Clutch torque capacity"
+msgstr ""
+
+msgid "Clutch wear limit"
+msgstr ""
+
+msgid "Conditions not met"
+msgstr ""
+
+msgid "Connect an ELM327 and disable CAN2."
+msgstr ""
+
+msgid "Coolant sensor"
+msgstr ""
+
+msgid "Coolant temperature"
+msgstr ""
+
+msgid "Crankshaft sensor"
+msgstr ""
+
+msgid "Current VIN"
+msgstr ""
+
+msgid "DEMO · Synthetic data only. No adapter access."
+msgstr ""
+
+msgid "DTC count and length disagree"
+msgstr ""
+
+msgid "DTC mismatch"
+msgstr ""
+
+msgid "Diagnostic information"
+msgstr ""
+
+msgid "Disengagement blocked by clutch"
+msgstr ""
+
+msgid "Display timeout"
+msgstr ""
+
+msgid "Downshift inhibited"
+msgstr ""
+
+msgid "Downstream oxygen heater"
+msgstr ""
+
+msgid "Downstream oxygen sensor"
+msgstr ""
+
+msgid "Drum 1 adaptation"
+msgstr ""
+
+msgid "Drum 1 end stops"
+msgstr ""
+
+msgid "Drum 2 adaptation"
+msgstr ""
+
+msgid "Drum 2 end stops"
+msgstr ""
+
+msgid "Drum connectors reversed"
+msgstr ""
+
+msgid "ECU EEPROM"
+msgstr ""
+
+msgid "ECU busy"
+msgstr ""
+
+msgid "ECU communication"
+msgstr ""
+
+msgid "ECU identification and VIN"
+msgstr ""
+
+msgid "ECU processor"
+msgstr ""
+
+msgid "ECU shutdown during shift"
+msgstr ""
+
+msgid "ELM trace · May contain VIN"
+msgstr ""
+
+msgid "EPS timeout"
+msgstr ""
+
+msgid "ETACS timeout"
+msgstr ""
+
+msgid "Empty ELM reply"
+msgstr ""
+
+msgid "Encoder / potentiometer 1"
+msgstr ""
+
+msgid "Encoder / potentiometer 2"
+msgstr ""
+
+msgid "Engagement blocked by clutch"
+msgstr ""
+
+msgid "Engine RAM"
+msgstr ""
+
+msgid "Engine fault reported"
+msgstr ""
+
+msgid "Engine sensors · OBD-II 01"
+msgstr ""
+
+msgid "Engine speed"
+msgstr ""
+
+msgid "Engine timeout"
+msgstr ""
+
+msgid "Experimental · Read only. Verify physical addresses for this ECU. Code descriptions refer to petrol MPI and Allshift."
+msgstr ""
+
+msgid "Fail-safe control"
+msgstr ""
+
+msgid "Fail-safe supervision"
+msgstr ""
+
+msgid "Fault details · 17"
+msgstr ""
+
+msgid "Faults and status · HEX"
+msgstr ""
+
+msgid "Faults and status · SAE"
+msgstr ""
+
+msgid "Fuel regulation"
+msgstr ""
+
+msgid "Full RAM check"
+msgstr ""
+
+msgid "Gear control RAM"
+msgstr ""
+
+msgid "Gear disengagement"
+msgstr ""
+
+msgid "Gear drive bridge"
+msgstr ""
+
+msgid "Gear engagement"
+msgstr ""
+
+msgid "Gear slip-out"
+msgstr ""
+
+msgid "Gearbox calculation input"
+msgstr ""
+
+msgid "Gearbox encoder 1"
+msgstr ""
+
+msgid "Gearbox encoder 2"
+msgstr ""
+
+msgid "Gearbox potentiometer 1"
+msgstr ""
+
+msgid "Gearbox potentiometer 2"
+msgstr ""
+
+msgid "Gearbox speed plausibility"
+msgstr ""
+
+msgid "Gearbox speed signal high"
+msgstr ""
+
+msgid "Hardware version"
+msgstr ""
+
+msgid "Ignition angle plausibility"
+msgstr ""
+
+msgid "Immobilizer"
+msgstr ""
+
+msgid "Incomplete ISO-TP reply"
+msgstr ""
+
+msgid "Injector 1"
+msgstr ""
+
+msgid "Injector 2"
+msgstr ""
+
+msgid "Injector 3"
+msgstr ""
+
+msgid "Injector 4"
+msgstr ""
+
+msgid "Intake air temperature"
+msgstr ""
+
+msgid "Intake temperature sensor"
+msgstr ""
+
+msgid "Invalid CAN frame or RX ID"
+msgstr ""
+
+msgid "Invalid ISO-TP frame"
+msgstr ""
+
+msgid "Invalid ISO-TP length"
+msgstr ""
+
+msgid "Invalid ISO-TP sequence or length"
+msgstr ""
+
+msgid "Invalid K-Line configuration"
+msgstr ""
+
+msgid "Invalid K-Line frame"
+msgstr ""
+
+msgid "Invalid measurement length"
+msgstr ""
+
+msgid "Item"
+msgstr ""
+
+msgid "K-Line address mismatch"
+msgstr ""
+
+msgid "K-Line length or checksum error"
+msgstr ""
+
+msgid "Knock sensor"
+msgstr ""
+
+msgid "Local record · 21 (raw)"
+msgstr ""
+
+msgid "Low voltage during adaptation"
+msgstr ""
+
+msgid "MIVEC oil valve circuit"
+msgstr ""
+
+msgid "MIVEC timing"
+msgstr ""
+
+msgid "MUT diagnostic variant"
+msgstr ""
+
+msgid "Main throttle signal high"
+msgstr ""
+
+msgid "Main throttle signal low"
+msgstr ""
+
+msgid "Manifold pressure"
+msgstr ""
+
+msgid "Manifold pressure sensor"
+msgstr ""
+
+msgid "Misfire 1"
+msgstr ""
+
+msgid "Misfire 2"
+msgstr ""
+
+msgid "Misfire 3"
+msgstr ""
+
+msgid "Misfire 4"
+msgstr ""
+
+msgid "Missing DTC count"
+msgstr ""
+
+msgid "Missing data or identifier mismatch"
+msgstr ""
+
+msgid "Mixture feedback"
+msgstr ""
+
+msgid "Multiple misfires"
+msgstr ""
+
+msgid "Negative response"
+msgstr ""
+
+msgid "No codes returned"
+msgstr ""
+
+msgid "Non-driven axle speed"
+msgstr ""
+
+msgid "Not detected"
+msgstr ""
+
+msgid "Open Mitsubishi Colt Z30 (MUT-III) directly"
+msgstr ""
+
+msgid "Origin / supplier"
+msgstr ""
+
+msgid "Original VIN"
+msgstr ""
+
+msgid "Part number"
+msgstr ""
+
+msgid "Pedal plausibility"
+msgstr ""
+
+msgid "Pedal sensor correlation"
+msgstr ""
+
+msgid "Pedal signal high"
+msgstr ""
+
+msgid "Pedal signal low"
+msgstr ""
+
+msgid "Pending"
+msgstr ""
+
+msgid "Pressure plausibility"
+msgstr ""
+
+msgid "Purge solenoid"
+msgstr ""
+
+msgid "Query / response"
+msgstr ""
+
+msgid "RPM plausibility"
+msgstr ""
+
+msgid "Read"
+msgstr ""
+
+msgid "Repeat every second"
+msgstr ""
+
+msgid "Request out of range"
+msgstr ""
+
+msgid "Response pending without final reply"
+msgstr ""
+
+msgid "SRS fault reported"
+msgstr ""
+
+msgid "SRS timeout"
+msgstr ""
+
+msgid "Save trace"
+msgstr ""
+
+msgid "Save trace (may include VIN)"
+msgstr ""
+
+msgid "Secondary throttle signal high"
+msgstr ""
+
+msgid "Secondary throttle signal low"
+msgstr ""
+
+msgid "Service not supported"
+msgstr ""
+
+msgid "Shift drum 1 motion"
+msgstr ""
+
+msgid "Shift drum 2 motion"
+msgstr ""
+
+msgid "Shift drum drive"
+msgstr ""
+
+msgid "Shift program selector"
+msgstr ""
+
+msgid "Software version"
+msgstr ""
+
+msgid "Speed signal"
+msgstr ""
+
+msgid "Steering angle timeout"
+msgstr ""
+
+msgid "Stored"
+msgstr ""
+
+msgid "Stored gearbox adaptations"
+msgstr ""
+
+msgid "Subfunction not supported"
+msgstr ""
+
+msgid "Supplier data"
+msgstr ""
+
+msgid "Target speed too high"
+msgstr ""
+
+msgid "Test incomplete"
+msgstr ""
+
+msgid "Throttle motor open circuit"
+msgstr ""
+
+msgid "Throttle position"
+msgstr ""
+
+msgid "Throttle sensor plausibility"
+msgstr ""
+
+msgid "Throttle servo range"
+msgstr ""
+
+msgid "Throttle servo relay"
+msgstr ""
+
+msgid "Torque limit"
+msgstr ""
+
+msgid "Torque supervision"
+msgstr ""
+
+msgid "Unexpected identification format"
+msgstr ""
+
+msgid "Unexpected response service"
+msgstr ""
+
+msgid "Unsupported read request"
+msgstr ""
+
+msgid "Upstream oxygen heater"
+msgstr ""
+
+msgid "Upstream oxygen sensor"
+msgstr ""
+
+msgid "Use a code such as P1710"
+msgstr ""
+
+msgid "Use two distinct physical CAN IDs"
+msgstr ""
+
+msgid "Value / status"
+msgstr ""
+
+msgid "Variant coding"
+msgstr ""
+
+msgid "Vehicle speed"
+msgstr ""
+
+msgid "Warning requested"
+msgstr ""
